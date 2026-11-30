@@ -29,6 +29,12 @@ jobs:
       # GitHub Pages serves 404.html for unknown paths; reuse the SPA shell so
       # deep links like /services still load the app.
       - run: cp dist/index.html dist/404.html
+      # Also publish a copy of the shell at each known route so those URLs return
+      # HTTP 200 (not 404) for visitors and search engines.
+      - run: |
+          for r in services about contact privacy-policy terms-and-conditions cable-tv internet why-us faq; do
+            mkdir -p "dist/$r" && cp dist/index.html "dist/$r/index.html"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
