@@ -104,7 +104,7 @@ function HomePage() {
             <p>Call for guidance and support with slow internet, outages, setup issues and cable problems. Talk to a real agent, no forms.</p>
             <div className="dch-hero-actions">
               <a href={PHONE_HREF} className="dch-btn dch-btn-accent"><Phone aria-hidden="true" /> Call support: {PHONE_DISPLAY}</a>
-              <Link to="/services" className="dch-btn dch-btn-ghost">Explore plans</Link>
+              <a href={PHONE_HREF} className="dch-btn dch-btn-ghost">Explore plans</a>
             </div>
             <dl className="dch-hero-stats">
               <div><dt>Support</dt><dd>Real agents</dd></div>
@@ -166,7 +166,7 @@ function HomePage() {
             <div>
               <h3>Bundle and save</h3>
               <p>Combine broadband and cable TV on one bill with bundle pricing confirmed for your area.</p>
-              <Link to="/services" className="text-arrow">See bundles <ArrowRight aria-hidden="true" /></Link>
+              <a href={PHONE_HREF} className="text-arrow">See bundles <ArrowRight aria-hidden="true" /></a>
             </div>
           </article>
         </div>
@@ -183,7 +183,7 @@ function HomePage() {
               <li><Check aria-hidden="true" />24/7 network monitoring</li>
               <li><Check aria-hidden="true" />One line for internet and TV</li>
             </ul>
-            <Link to="/about" className="dch-btn dch-btn-accent">How our network works <ArrowRight aria-hidden="true" /></Link>
+            <a href={PHONE_HREF} className="dch-btn dch-btn-accent">How our network works <ArrowRight aria-hidden="true" /></a>
           </div>
           <div className="dch-diagram-card glass"><NetworkDiagram /></div>
         </div>
@@ -262,8 +262,8 @@ function HomePage() {
           <p>Find answers about installation, speeds and channel packages, or talk to our team directly.</p>
         </div>
         <div className="dch-faq-actions">
-          <Link to="/contact" className="dch-btn dch-btn-primary">Read the FAQ <ArrowRight aria-hidden="true" /></Link>
-          <Link to="/services" className="dch-btn dch-btn-outline">Compare plans</Link>
+          <a href={PHONE_HREF} className="dch-btn dch-btn-primary">Read the FAQ <ArrowRight aria-hidden="true" /></a>
+          <a href={PHONE_HREF} className="dch-btn dch-btn-outline">Compare plans</a>
         </div>
       </section>
 

@@ -108,8 +108,8 @@ function SiteFooter() {
         </div>
         <div className="footer-column">
           <h2>Get in touch</h2>
-          <p>Use the enquiry form to share your area and what you are looking for.</p>
-          <Link to="/contact">Send an enquiry <ArrowRight aria-hidden="true" /></Link>
+          <p>Call us to share your area and what you are looking for.</p>
+          <a href={PHONE_HREF}>Call {PHONE_DISPLAY} <ArrowRight aria-hidden="true" /></a>
         </div>
       </div>
       <div className="site-container footer-bottom">

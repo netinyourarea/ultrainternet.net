@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { PHONE_HREF } from "@/lib/site-config";
 import { ArrowRight, Baby, Check, Film, Globe, Headphones, Lock, Newspaper, Music, Router, ShieldCheck, Trophy, Tv, Wifi, Wrench, Zap } from "lucide-react";
 
 import { ContactCta, PageIntro, SectionKicker, pageHead } from "@/components/site-layout";
@@ -122,7 +123,7 @@ function ServicesPage() {
                   <h3>{p.name}</h3>
                   <div className="dch-tier-speed"><strong>{p.speed}</strong><span>{p.unit}</span></div>
                   <ul>{p.features.map((f) => <li key={f}><Check aria-hidden="true" />{f}</li>)}</ul>
-                  <Link to="/contact" className="text-arrow">Check availability <ArrowRight aria-hidden="true" /></Link>
+                  <a href={PHONE_HREF} className="text-arrow">Check availability <ArrowRight aria-hidden="true" /></a>
                 </article>
               ))}
             </div>
@@ -135,7 +136,7 @@ function ServicesPage() {
                   <h3>{p.name}</h3>
                   <div className="dch-tier-speed"><strong>{p.channels}</strong><span>channels</span></div>
                   <ul>{p.features.map((f) => <li key={f}><Check aria-hidden="true" />{f}</li>)}</ul>
-                  <Link to="/contact" className="text-arrow">Ask about this package <ArrowRight aria-hidden="true" /></Link>
+                  <a href={PHONE_HREF} className="text-arrow">Ask about this package <ArrowRight aria-hidden="true" /></a>
                 </article>
               ))}
             </div>
@@ -148,7 +149,7 @@ function ServicesPage() {
                   <h3>{p.name}</h3>
                   <p className="dch-bundle-parts">{p.parts}</p>
                   <p className="dch-save">Bundle discount applies</p>
-                  <Link to="/contact" className="text-arrow">Get bundle pricing <ArrowRight aria-hidden="true" /></Link>
+                  <a href={PHONE_HREF} className="text-arrow">Get bundle pricing <ArrowRight aria-hidden="true" /></a>
                 </article>
               ))}
             </div>

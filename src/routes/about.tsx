@@ -1,4 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { PHONE_HREF } from "@/lib/site-config";
 import { ArrowRight, Eye, HeartHandshake, MapPin, ShieldCheck, Users, Wrench } from "lucide-react";
 
 import { ContactCta, SectionKicker, pageHead } from "@/components/site-layout";
@@ -112,7 +113,7 @@ function AboutPage() {
               <article key={t.title}><t.icon aria-hidden="true" /><div><h3>{t.title}</h3><p>{t.text}</p></div></article>
             ))}
           </div>
-          <p className="dch-coverage"><MapPin aria-hidden="true" /> Not sure we cover you? <Link to="/contact">Check your address <ArrowRight aria-hidden="true" /></Link></p>
+          <p className="dch-coverage"><MapPin aria-hidden="true" /> Not sure we cover you? <a href={PHONE_HREF}>Check your address <ArrowRight aria-hidden="true" /></a></p>
         </div>
       </section>
 
