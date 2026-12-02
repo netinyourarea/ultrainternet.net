@@ -3,7 +3,7 @@ import { Headset, Phone, X } from "lucide-react";
 
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/site-config";
 
-const DELAY_MS = 5000;
+const DELAY_MS = 12000;
 const STORAGE_KEY = "ui-support-popup-dismissed";
 
 function wasDismissed() {
